@@ -1,0 +1,5 @@
+Fictional Acme Analytics Employee Handbook — demonstration content only.
+Leave policy: Full-time employees receive 20 paid annual leave days per calendar year. Leave requests should be submitted to the manager at least 5 business days in advance. Sick leave may be reported on the day of illness.
+Remote work: Employees can work remotely up to two days each week with manager approval. Staff must use company-managed devices and connect through the corporate VPN when accessing internal systems.
+Learning budget: Employees receive an annual professional development budget of INR 25,000. Courses and certifications require written approval from the department head before purchase.
+Security: Report suspected phishing to the security team immediately. Never share credentials or one-time passwords. Multi-factor authentication is required for all company accounts.

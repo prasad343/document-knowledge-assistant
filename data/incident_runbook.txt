@@ -1,0 +1,5 @@
+Fictional Acme Analytics IT Incident Runbook — demonstration content only.
+Incident severity: Severity 1 means a critical service outage affecting most users. Page the on-call engineer immediately and open an incident channel. Provide a status update every 30 minutes until mitigation.
+Incident severity: Severity 2 means degraded functionality affecting a subset of users. Notify the service owner within one hour and track the issue in the incident register.
+Post-incident review: A blameless incident review should be completed within five business days. Include root cause, timeline, impact, and action items with owners.
+Backup policy: Production database backups run daily. Restoration drills are performed quarterly. Backup access is restricted to authorized operations staff.

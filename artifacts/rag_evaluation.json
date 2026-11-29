@@ -1,0 +1,73 @@
+{
+  "backend": "TF-IDF cosine retrieval",
+  "generation_requested": false,
+  "generated_answers": 0,
+  "dataset": "Hand-written fictional policy and evaluation questions, not an external benchmark.",
+  "cases": [
+    {
+      "question": "How many annual leave days are provided?",
+      "expected": "20 paid annual leave days",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "When should expense claims be submitted?",
+      "expected": "30 calendar days",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "How often are production database backups performed?",
+      "expected": "backups run daily",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "What is the hotel spending cap?",
+      "expected": "INR 5,000",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "What is the annual professional development budget?",
+      "expected": "INR 25,000",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    },
+    {
+      "question": "How many remote work days each week?",
+      "expected": "two days each week",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_match": true,
+      "citation_ids_valid": true,
+      "expected_evidence_cited": true,
+      "answer_mode": "Local extractive retrieval (rule-based, not an LLM)"
+    }
+  ],
+  "hit_at_1": 1.0,
+  "hit_at_4": 1.0,
+  "answer_match": 1.0,
+  "citation_ids_valid": 1.0,
+  "expected_evidence_cited": 1.0
+}

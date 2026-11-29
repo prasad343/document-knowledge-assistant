@@ -1,0 +1,50 @@
+{
+  "dataset": "six hand-written questions on fictional policies; not a benchmark",
+  "cases": [
+    {
+      "question": "How many annual leave days are provided?",
+      "expected": "20 paid annual leave days",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_contains_expected": true
+    },
+    {
+      "question": "When should expense claims be submitted?",
+      "expected": "30 calendar days",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_contains_expected": true
+    },
+    {
+      "question": "How often are production database backups performed?",
+      "expected": "backups run daily",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_contains_expected": true
+    },
+    {
+      "question": "What is the hotel spending cap?",
+      "expected": "INR 5,000",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_contains_expected": true
+    },
+    {
+      "question": "What is the annual professional development budget?",
+      "expected": "INR 25,000",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_contains_expected": true
+    },
+    {
+      "question": "How many remote work days each week?",
+      "expected": "two days each week",
+      "hit_at_1": true,
+      "hit_at_4": true,
+      "answer_contains_expected": true
+    }
+  ],
+  "hit_at_1": 1.0,
+  "hit_at_4": 1.0,
+  "answer_match": 1.0
+}

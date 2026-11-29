@@ -1,0 +1,4 @@
+Fictional Acme Analytics Expense Policy — demonstration content only.
+Expense reimbursement: Submit expense claims within 30 calendar days of purchase. Attach an itemized receipt and cost center. The finance team processes approved claims within 10 business days.
+Business travel: Domestic flights should be booked in economy class. Hotel spending is capped at INR 5,000 per night unless approved by the travel manager. Local transport requires a receipt.
+Meals: Business meals up to INR 1,000 per person are reimbursable when the business purpose and attendees are documented. Alcohol is not reimbursable.
